@@ -1,0 +1,25 @@
+== Overview ==
+This is a applet and screensaver for [[Squeezebox Controller]]/[[Squeezebox Touch|Touch]]/[[Squeezebox Radio|Radio]] devices that make is possible to browse and view a slideshow of your albums using similar principles as the Cover Flow view used by Apple on Mac and iPod.
+
+[[Image:Albumflowtouch.png]]
+[[Image:Albumflowcontroller.png]]
+[[Image:Albumflowradio.png]]
+
+== Installation ==
+# Goto '''Squeezebox Server Settings/Plugins''' and make sure the '''Show all 3rd party plugins''' checkbox is checked
+# On the Squeezebox Touch, Radio or Controller goto '''Settings/Advanced/Applet Installer''' and select to install Album Flow applet.
+#* Please note that earlier versions of this applet will require you to also install the '''License Manager''' applet.
+#* Please note that earlier versions of this applet will require you to purchase a license.
+
+'''Note!'''
+* More information about how to purchase and activate the commercial license can be found through the [[License Manager plugin]]
+
+== Bugs and new features ==
+The current list of known bugs and wishes for new features can be found here:
+* http://code.google.com/p/erlandplugins/issues/list?q=label%3AApplet-AlbumFlow&can=2
+
+If you want to encourage future development of this plugin you should also consider making a donation or purchasing a license
+
+http://license.isaksson.info
+
+[[Category:SqueezeOS]]
